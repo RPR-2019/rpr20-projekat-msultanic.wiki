@@ -7,6 +7,6 @@ Planirana su 4 nivoa pristupa, prvi i najveći nivo je nivo administratora, zati
 1. Da li je potreban fixan broj mjesta mekteba i drugih organizacionih jedinica (uz npr slobodnih n procenata - jer je broj u stvarnosti poprilično fixan i izrazito su male promjene) ili broj na svakom nivou treba da bude promjenjiv?
 2...
 
-Odgovori:
+**Odgovori**:
 1. Treba da bude podržano da se može odrediti koliki je maksimalan broj učenika, pa da se po tom broju ograničava broj osoba koji se može unijeti. Slično i za druge organizacione nivoe.
 
